@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+  --color-jagung: #ffc61a;
+  --color-mentega: #fff6d6;
+  --color-arang: #2b1d06;
+  --font-logo: "Damion", cursive;
+  --font-sans: "Figtree", system-ui, sans-serif;
+}
+
+html { scroll-behavior: smooth; }

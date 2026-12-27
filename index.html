@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Borhap · Es Jagung Hawai</title>
+  <link href="https://fonts.googleapis.com/css2?family=Damion&family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+  <link href="src/output.css" rel="stylesheet">
+</head>
+<body class="bg-mentega font-sans text-arang">
+
+  <header class="sticky top-0 z-10 bg-jagung">
+    <div class="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-2 px-5 py-3">
+      <a href="#" class="font-logo text-4xl">Borhap</a>
+      <nav class="flex flex-wrap gap-4 text-sm font-extrabold">
+        <a href="#menu" class="hover:underline">Menu</a>
+        <a href="#acara" class="hover:underline">Acara</a>
+        <a href="#cabang" class="hover:underline">Cabang</a>
+        <a href="#saran" class="hover:underline">Kritik & saran</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="bg-jagung">
+    <div class="mx-auto grid max-w-5xl items-center gap-10 px-5 py-14 md:grid-cols-2">
+      <div>
+        <h1 class="text-5xl font-extrabold leading-tight md:text-6xl">Es jagung hawai, dingin dan manis.</h1>
+        <p class="mt-4 text-lg font-semibold">Sejak 2018. Buka jam 10.00 pagi sampai maghrib.</p>
+        <a href="https://wa.me/6285262051186?text=Halo%20Borhap%2C%20aku%20mau%20pesan%20es%20jagung." target="_blank" rel="noopener" class="mt-7 inline-block rounded-full bg-arang px-8 py-4 font-extrabold text-mentega hover:opacity-85">Pesan lewat WhatsApp</a>
+      </div>
+
+      <div class="relative mx-auto flex aspect-square w-full max-w-sm items-end justify-center overflow-hidden rounded-full bg-mentega pb-10">
+        <div aria-hidden="true" class="relative flex w-44 flex-col items-center">
+          <div class="absolute -top-16 right-10 h-32 w-4 rotate-12 rounded-full bg-arang"></div>
+          <div class="relative h-24 w-44 rounded-t-full bg-[radial-gradient(#ffc61a_50%,#e89b00_55%,#fff6d6_70%)] bg-size-[18px_18px]"></div>
+          <div class="relative h-44 w-44 bg-arang [clip-path:polygon(0_0,100%_0,82%_100%,18%_100%)]">
+            <p class="pt-14 text-center font-logo text-4xl text-jagung">Borhap</p>
+          </div>
+        </div>
+        <img src="images/hero.jpg" alt="Es jagung hawai Borhap" class="absolute inset-0 size-full object-cover" onerror="this.remove()">
+      </div>
+    </div>
+  </section>
+
+  <main class="mx-auto max-w-5xl space-y-20 px-5 py-20">
+    <section id="menu" class="scroll-mt-28">
+      <h2 class="font-logo text-5xl">Menu kami</h2>
+      <div class="mt-8 flex flex-wrap items-center justify-between gap-5 rounded-3xl bg-white p-8">
+        <div>
+          <h3 class="text-2xl font-extrabold">Es Jagung Original</h3>
+          <p class="mt-1">Jagung manis, es serut, segar buat siang hari.</p>
+        </div>
+        <a href="https://wa.me/6285262051186?text=Halo%20Borhap%2C%20aku%20mau%20pesan%20Es%20Jagung%20Original." target="_blank" rel="noopener" class="rounded-full bg-jagung px-7 py-3 font-extrabold hover:opacity-85">Pesan ini</a>
+      </div>
+    </section>
+
+    <section id="acara" class="scroll-mt-28 rounded-3xl bg-arang p-8 text-mentega md:p-12">
+      <h2 class="font-logo text-5xl text-jagung">Bisa pesan untuk acara</h2>
+      <p class="mt-4 max-w-lg">Ulang tahun, arisan, syukuran, atau acara sekolah? Kabari kami tanggal, lokasi, dan jumlah porsinya.</p>
+      <a href="https://wa.me/6285262051186?text=Halo%20Borhap%2C%20aku%20mau%20pesan%20untuk%20acara.%0ATanggal%3A%0ALokasi%3A%0AJumlah%20porsi%3A" target="_blank" rel="noopener" class="mt-6 inline-block rounded-full bg-jagung px-7 py-3 font-extrabold text-arang hover:opacity-85">Tanya pesanan acara</a>
+    </section>
+
+    <section id="cabang" class="scroll-mt-28">
+      <h2 class="font-logo text-5xl">Cari gerobak kami</h2>
+      <p class="mt-3">Buka 10.00 sampai maghrib.</p>
+      <div class="mt-8 grid gap-4 sm:grid-cols-2">
+        <a href="https://share.google/5vJvIqe18H4apq6si" target="_blank" rel="noopener" class="rounded-3xl bg-white p-8 hover:bg-jagung">
+          <span class="block text-2xl font-extrabold">Gerobak 1</span>
+          <span class="underline">Lihat lokasi</span>
+        </a>
+        <a href="https://youtu.be/WKojkVREXgc?si=-P75nG8qNpNN8mFh" target="_blank" rel="noopener" class="rounded-3xl bg-white p-8 hover:bg-jagung">
+          <span class="block text-2xl font-extrabold">Gerobak 2</span>
+          <span class="underline">Lihat video lokasi</span>
+        </a>
+      </div>
+    </section>
+
+    <section id="saran" class="grid scroll-mt-28 gap-8 md:grid-cols-2">
+      <div>
+        <h2 class="font-logo text-5xl">Kritik & saran</h2>
+        <p class="mt-3">Pesanmu akan terbuka di WhatsApp, tinggal tekan kirim.</p>
+      </div>
+      <form id="form-saran" class="grid gap-4 rounded-3xl bg-white p-6">
+        <label class="font-semibold">Nama (boleh kosong)
+          <input id="nama" class="mt-1 w-full rounded-xl border-2 border-arang/20 p-3">
+        </label>
+        <label class="font-semibold">Kritik atau saran
+          <textarea id="pesan" required rows="4" class="mt-1 w-full rounded-xl border-2 border-arang/20 p-3"></textarea>
+        </label>
+        <button class="rounded-full bg-jagung px-7 py-3 font-extrabold hover:opacity-85">Kirim lewat WhatsApp</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="bg-jagung px-5 py-10 text-center">
+    <p class="font-logo text-4xl">Borhap</p>
+    <p class="mt-2 font-semibold">Es jagung hawai, sejak 2018</p>
+    <p class="mt-4 text-sm">© 2026 Nasywah Nabilah</p>
+  </footer>
+
+  <script>
+    document.querySelector("#form-saran").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const nama = document.querySelector("#nama").value.trim() || "Pelanggan";
+      const pesan = document.querySelector("#pesan").value.trim();
+      const teks = `Kritik/saran dari ${nama}:\n${pesan}`;
+      window.open(`https://wa.me/6285262051186?text=${encodeURIComponent(teks)}`, "_blank");
+    });
+  </script>
+</body>
+</html>
